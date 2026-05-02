@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Ramdev Tea Center | Bardoli Online Pickup</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        .flipkart-blue { background-color: #2874f0; }
+        .flipkart-yellow { background-color: #fb641b; }
+        body { font-family: 'Roboto', sans-serif; }
+        .product-card { transition: transform 0.2s, box-shadow 0.2s; border: 1px solid #e0e0e0; height: 100%; display: flex; flex-direction: column; }
+        .product-card:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .category-title { border-bottom: 2px solid #2874f0; display: inline-block; padding-bottom: 2px; margin-bottom: 15px; color: #111; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <header class="flipkart-blue p-3 text-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto flex justify-between items-center px-2">
+            <div class="flex flex-col">
+                <h1 class="text-xl font-bold italic leading-none">Shree Ramdev</h1>
+                <span class="text-[10px] italic text-yellow-400 font-bold">Tea Center Plus <span class="text-white">+</span></span>
+            </div>
+            <div class="hidden md:block w-1/2">
+                <input type="text" placeholder="Search for items..." class="w-full p-2 text-black rounded-sm outline-none text-sm">
+            </div>
+            <button class="bg-white text-blue-600 px-5 py-1 text-sm font-semibold rounded-sm shadow">Menu</button>
+        </div>
+    </header>
+
+    <div class="bg-white border-b p-2 shadow-sm sticky top-[56px] z-40">
+        <div class="container mx-auto flex items-center justify-between px-2">
+            <p class="text-[10px] md:text-xs text-gray-700">📍 <b>Bardoli:</b> Sardar Arcade ni Saame, Gopal Locho ni Gali</p>
+            <a href="tel:8905320031" class="text-blue-600 text-[10px] font-bold">📞 Call Support</a>
+        </div>
+    </div>
+
+    <main class="container mx-auto p-2 pb-24">
+        
+        <div class="bg-white p-4 mb-6 rounded-sm shadow-sm border-l-4 border-blue-600 mt-2">
+            <label class="block text-sm font-bold text-gray-800 mb-1">Apna Naam Likhein (Order ke liye):</label>
+            <input type="text" id="userName" class="w-full border border-gray-300 p-2 rounded-sm outline-blue-500 text-base" placeholder="Enter Your Name">
+            <p class="text-[9px] text-blue-600 mt-1 font-medium">Order confirm hote hi humein WhatsApp par message mil jayega.</p>
+        </div>
+
+        <h2 class="category-title text-sm mt-4">☕ Chai & Beverages</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+            <div class="bg-white product-card rounded-sm overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1544787210-2211d44b565a?w=400" class="h-32 object-cover">
+                <div class="p-2 flex flex-col flex-grow justify-between">
+                    <h3 class="text-xs font-bold text-gray-800">Regular Chai</h3>
+                    <div class="flex gap-2 mt-2">
+                        <button onclick="orderItem('Regular Chai (Half)', '10')" class="bg-gray-100 text-[10px] font-bold flex-1 py-1.5 border rounded-sm">Half ₹10</button>
+                        <button onclick="orderItem('Regular Chai (Full)', '25')" class="bg-gray-100 text-[10px] font-bold flex-1 py-1.5 border rounded-sm">Full ₹25</button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white product-card rounded-sm overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1594631252845-29fc45865157?w=400" class="h-32 object-cover">
+                <div class="p-2 flex flex-col flex-grow justify-between">
+                    <h3 class="text-xs font-bold text-orange-600">Special Masala Chai</h3>
+                    <div class="flex gap-2 mt-2">
+                        <button onclick="orderItem('Special Chai (Half)', '20')" class="bg-orange-50 text-orange-700 text-[10px] font-bold flex-1 py-1.5 border border-orange-200 rounded-sm">Half ₹20</button>
+                        <button onclick="orderItem('Special Chai (Full)', '25')" class="bg-orange-50 text-orange-700 text-[10px] font-bold flex-1 py-1.5 border border-orange-200 rounded-sm">Full ₹25</button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white product-card rounded-sm overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400" class="h-32 object-cover">
+                <div class="p-2 flex flex-col flex-grow justify-between text-center">
+                    <h3 class="text-xs font-bold">Strong Coffee</h3>
+                    <div class="flex gap-2 mt-2">
+                        <button onclick="orderItem('Coffee (Half)', '10')" class="bg-blue-50 text-blue-700 text-[10px] font-bold flex-1 py-1.5 rounded-sm">Half ₹10</button>
+                        <button onclick="orderItem('Coffee (Full)', '25')" class="bg-blue-50 text-blue-700 text-[10px] font-bold flex-1 py-1.5 rounded-sm">Full ₹25</button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white product-card rounded-sm overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1550583724-125581f77033?w=400" class="h-32 object-cover">
+                <div class="p-2 flex flex-col flex-grow justify-between text-center">
+                    <h3 class="text-xs font-bold text-gray-700">Hot Milk</h3>
+                    <div class="flex gap-2 mt-2">
+                        <button onclick="orderItem('Hot Milk (Half)', '10')" class="bg-gray-50 text-[10px] font-bold flex-1 py-1.5 rounded-sm">Half ₹10</button>
+                        <button onclick="orderItem('Hot Milk (Full)', '25')" class="bg-gray-50 text-[10px] font-bold flex-1 py-1.5 rounded-sm">Full ₹25</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="category-title text-sm mt-6">🍪 Premium Biscuits (₹5)</h2>
+        <div class="flex space-x-3 overflow-x-auto pb-4 px-1">
+            <script>
+                const biscuits = [
+                    {n: "20-20", i: "https://m
